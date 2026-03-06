@@ -1,0 +1,21 @@
+---
+title: "flowStartingPoints"
+url: "https://developers.figma.com/docs/plugins/api/properties/PageNode-flowstartingpoints/"
+section: "plugins"
+---
+
+# flowStartingPoints
+
+The sorted list of flow starting points used when accessing Presentation view.
+
+Supported on:
+
+-   [PageNode](/docs/plugins/api/PageNode/)
+
+## Signature[​](#signature "Direct link to Signature")
+
+### [flowStartingPoints](/docs/plugins/api/properties/PageNode-flowstartingpoints/): ReadonlyArray<{ nodeId: string; name: string }>
+
+## Remarks[​](#remarks "Direct link to Remarks")
+
+The default starting point is the first one (e.g., used when no frames are selected and you click the toolbar's play icon to enter Presentation view).

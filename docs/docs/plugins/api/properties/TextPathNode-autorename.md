@@ -1,0 +1,21 @@
+---
+title: "autoRename"
+url: "https://developers.figma.com/docs/plugins/api/properties/TextPathNode-autorename/"
+section: "plugins"
+---
+
+# autoRename
+
+Whether updating the characters in the text node should update the name of the node. If this is set to true, `name` will be auto-derived from `characters`.
+
+Supported on:
+
+-   [TextPathNode](/docs/plugins/api/TextPathNode/)
+
+## Signature[​](#signature "Direct link to Signature")
+
+### [autoRename](/docs/plugins/api/properties/TextPathNode-autorename/): boolean
+
+## Remarks[​](#remarks "Direct link to Remarks")
+
+This is automatically reset to false if `name` is modified in order to allow the node to keep the new name.

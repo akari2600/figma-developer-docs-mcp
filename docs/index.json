@@ -1,0 +1,3296 @@
+{
+  "generatedAt": "2026-03-06T00:40:48.097Z",
+  "totalPages": 649,
+  "sections": {
+    "general": {
+      "count": 1,
+      "pages": [
+        {
+          "path": "/compare-apis",
+          "title": "Compare the Figma APIs",
+          "url": "https://developers.figma.com/compare-apis/"
+        }
+      ]
+    },
+    "code-connect": {
+      "count": 18,
+      "pages": [
+        {
+          "path": "/docs/code-connect",
+          "title": "Introduction",
+          "url": "https://developers.figma.com/docs/code-connect/"
+        },
+        {
+          "path": "/docs/code-connect/api/config-file",
+          "title": "Configuring your project",
+          "url": "https://developers.figma.com/docs/code-connect/api/config-file/"
+        },
+        {
+          "path": "/docs/code-connect/ci-cd",
+          "title": "Continuous Integration",
+          "url": "https://developers.figma.com/docs/code-connect/ci-cd/"
+        },
+        {
+          "path": "/docs/code-connect/code-connect-ui-github",
+          "title": "Connect to your GitHub repository",
+          "url": "https://developers.figma.com/docs/code-connect/code-connect-ui-github/"
+        },
+        {
+          "path": "/docs/code-connect/code-connect-ui-setup",
+          "title": "Getting Started with Code Connect UI",
+          "url": "https://developers.figma.com/docs/code-connect/code-connect-ui-setup/"
+        },
+        {
+          "path": "/docs/code-connect/common-issues",
+          "title": "Common issues",
+          "url": "https://developers.figma.com/docs/code-connect/common-issues/"
+        },
+        {
+          "path": "/docs/code-connect/comparing-cc",
+          "title": "Comparing Code Connect UI and Code Connect CLI",
+          "url": "https://developers.figma.com/docs/code-connect/comparing-cc/"
+        },
+        {
+          "path": "/docs/code-connect/compose",
+          "title": "Connecting Jetpack Compose components",
+          "url": "https://developers.figma.com/docs/code-connect/compose/"
+        },
+        {
+          "path": "/docs/code-connect/custom-parsers",
+          "title": "Custom parsers",
+          "url": "https://developers.figma.com/docs/code-connect/custom-parsers/"
+        },
+        {
+          "path": "/docs/code-connect/github-permissions",
+          "title": "GitHub App Permissions Overview",
+          "url": "https://developers.figma.com/docs/code-connect/github-permissions/"
+        },
+        {
+          "path": "/docs/code-connect/html",
+          "title": "Connecting Web components",
+          "url": "https://developers.figma.com/docs/code-connect/html/"
+        },
+        {
+          "path": "/docs/code-connect/no-parser",
+          "title": "Connecting code with template files",
+          "url": "https://developers.figma.com/docs/code-connect/no-parser/"
+        },
+        {
+          "path": "/docs/code-connect/quickstart-guide",
+          "title": "Getting started with Code Connect CLI",
+          "url": "https://developers.figma.com/docs/code-connect/quickstart-guide/"
+        },
+        {
+          "path": "/docs/code-connect/react",
+          "title": "Connecting React components",
+          "url": "https://developers.figma.com/docs/code-connect/react/"
+        },
+        {
+          "path": "/docs/code-connect/storybook",
+          "title": "Integrating with Storybook",
+          "url": "https://developers.figma.com/docs/code-connect/storybook/"
+        },
+        {
+          "path": "/docs/code-connect/swiftui",
+          "title": "Connecting SwiftUI components",
+          "url": "https://developers.figma.com/docs/code-connect/swiftui/"
+        },
+        {
+          "path": "/docs/code-connect/template-api",
+          "title": "Template API",
+          "url": "https://developers.figma.com/docs/code-connect/template-api/"
+        },
+        {
+          "path": "/docs/code-connect/template-v2-api",
+          "title": "Template V2 API Reference",
+          "url": "https://developers.figma.com/docs/code-connect/template-v2-api/"
+        }
+      ]
+    },
+    "code": {
+      "count": 19,
+      "pages": [
+        {
+          "path": "/docs/code",
+          "title": "Introduction",
+          "url": "https://developers.figma.com/docs/code/"
+        },
+        {
+          "path": "/docs/code/bring-your-design-system-package",
+          "title": "Bring your design system package to Figma Make",
+          "url": "https://developers.figma.com/docs/code/bring-your-design-system-package/"
+        },
+        {
+          "path": "/docs/code/code-layers-components-and-instances",
+          "title": "Code layers, components, and instances",
+          "url": "https://developers.figma.com/docs/code/code-layers-components-and-instances/"
+        },
+        {
+          "path": "/docs/code/cookie-consent-mode",
+          "title": "cookie-consent-mode",
+          "url": "https://developers.figma.com/docs/code/cookie-consent-mode/"
+        },
+        {
+          "path": "/docs/code/create-your-first-code-layer",
+          "title": "Create your first code layer",
+          "url": "https://developers.figma.com/docs/code/create-your-first-code-layer/"
+        },
+        {
+          "path": "/docs/code/define-properties",
+          "title": "defineProperties",
+          "url": "https://developers.figma.com/docs/code/define-properties/"
+        },
+        {
+          "path": "/docs/code/embed-html-css-javascript",
+          "title": "Embed HTML, CSS, and JavaScript",
+          "url": "https://developers.figma.com/docs/code/embed-html-css-javascript/"
+        },
+        {
+          "path": "/docs/code/fetch-data-from-external-apis",
+          "title": "Fetch data from external APIs",
+          "url": "https://developers.figma.com/docs/code/fetch-data-from-external-apis/"
+        },
+        {
+          "path": "/docs/code/how-to-write-great-prompts",
+          "title": "How to write great prompts",
+          "url": "https://developers.figma.com/docs/code/how-to-write-great-prompts/"
+        },
+        {
+          "path": "/docs/code/intro-to-figma-make",
+          "title": "Intro to Figma Make",
+          "url": "https://developers.figma.com/docs/code/intro-to-figma-make/"
+        },
+        {
+          "path": "/docs/code/intro-to-figma-sites",
+          "title": "Intro to Figma Sites",
+          "url": "https://developers.figma.com/docs/code/intro-to-figma-sites/"
+        },
+        {
+          "path": "/docs/code/iterate-your-code-with-ai",
+          "title": "Iterate your code with AI",
+          "url": "https://developers.figma.com/docs/code/iterate-your-code-with-ai/"
+        },
+        {
+          "path": "/docs/code/props-and-variables",
+          "title": "Props and variables",
+          "url": "https://developers.figma.com/docs/code/props-and-variables/"
+        },
+        {
+          "path": "/docs/code/share-data-between-layers",
+          "title": "Share data between layers",
+          "url": "https://developers.figma.com/docs/code/share-data-between-layers/"
+        },
+        {
+          "path": "/docs/code/use-active-breakpoint",
+          "title": "useActiveBreakpoint",
+          "url": "https://developers.figma.com/docs/code/use-active-breakpoint/"
+        },
+        {
+          "path": "/docs/code/use-packages-and-third-party-libraries",
+          "title": "Use packages and third-party libraries",
+          "url": "https://developers.figma.com/docs/code/use-packages-and-third-party-libraries/"
+        },
+        {
+          "path": "/docs/code/use-snapshot",
+          "title": "useSnapshot",
+          "url": "https://developers.figma.com/docs/code/use-snapshot/"
+        },
+        {
+          "path": "/docs/code/working-with-react",
+          "title": "Working with React",
+          "url": "https://developers.figma.com/docs/code/working-with-react/"
+        },
+        {
+          "path": "/docs/code/write-design-system-guidelines",
+          "title": "Write design system guidelines for Figma Make",
+          "url": "https://developers.figma.com/docs/code/write-design-system-guidelines/"
+        }
+      ]
+    },
+    "embeds": {
+      "count": 8,
+      "pages": [
+        {
+          "path": "/docs/embeds",
+          "title": "Embed Figma files",
+          "url": "https://developers.figma.com/docs/embeds/"
+        },
+        {
+          "path": "/docs/embeds/embed-api",
+          "title": "Embed API",
+          "url": "https://developers.figma.com/docs/embeds/embed-api/"
+        },
+        {
+          "path": "/docs/embeds/embed-figma-file",
+          "title": "Embed a Figma file",
+          "url": "https://developers.figma.com/docs/embeds/embed-figma-file/"
+        },
+        {
+          "path": "/docs/embeds/embed-figma-prototype",
+          "title": "Embed a Figma prototype",
+          "url": "https://developers.figma.com/docs/embeds/embed-figma-prototype/"
+        },
+        {
+          "path": "/docs/embeds/embed-kit-2.0",
+          "title": "Embed Kit 2.0",
+          "url": "https://developers.figma.com/docs/embeds/embed-kit-2.0/"
+        },
+        {
+          "path": "/docs/embeds/resources",
+          "title": "Resources",
+          "url": "https://developers.figma.com/docs/embeds/resources/"
+        },
+        {
+          "path": "/docs/embeds/security-access",
+          "title": "Security and access",
+          "url": "https://developers.figma.com/docs/embeds/security-access/"
+        },
+        {
+          "path": "/docs/embeds/troubleshooting",
+          "title": "Troubleshooting",
+          "url": "https://developers.figma.com/docs/embeds/troubleshooting/"
+        }
+      ]
+    },
+    "figma-mcp-server": {
+      "count": 23,
+      "pages": [
+        {
+          "path": "/docs/figma-mcp-server",
+          "title": "Introduction",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/add-custom-rules",
+          "title": "Add custom rules and instructions",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/add-custom-rules/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/avoid-large-frames",
+          "title": "Avoid selecting large, heavy frames",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/avoid-large-frames/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/bringing-make-context-to-your-agent",
+          "title": "Resources (Make → MCP)",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/bringing-make-context-to-your-agent/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/code-connect-integration",
+          "title": "Code Connect integration",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/code-connect-integration/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/getting-500-error",
+          "title": "I'm getting a 500 error",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/getting-500-error/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/images-stopped-loading",
+          "title": "Images have stopped loading",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/images-stopped-loading/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/local-server-installation",
+          "title": "Desktop server (using desktop app)",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/local-server-installation/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/mcp-clients-issues",
+          "title": "Known issues with MCP clients",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/mcp-clients-issues/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/mcp-vs-agent",
+          "title": "What the MCP sends vs. what the agent does",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/mcp-vs-agent/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/plans-access-and-permissions",
+          "title": "Plans, access, and permissions",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/plans-access-and-permissions/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/remote-server-installation",
+          "title": "Remote server",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/server-returning-web-code",
+          "title": "The server keeps returning web/react code",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/server-returning-web-code/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/skill-code-connect-components",
+          "title": "Skill: Code Connect Components",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/skill-code-connect-components/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/skill-create-design-system-rules",
+          "title": "Skill: Create Design System Rules",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/skill-create-design-system-rules/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/skill-implement-design",
+          "title": "Skill: Implement Design",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/skill-implement-design/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/structure-figma-file",
+          "title": "Structure your Figma file for better code",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/structure-figma-file/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/stuck-or-slow",
+          "title": "It's stuck or too slow",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/stuck-or-slow/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/tools-and-prompts",
+          "title": "Tools and prompts",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/tools-not-loading",
+          "title": "Tools aren't loading or connection lost",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/tools-not-loading/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/trigger-specific-tools",
+          "title": "Trigger specific tools when needed",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/trigger-specific-tools/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/variables-vs-code",
+          "title": "Tried to fetch variables, but got code instead",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/variables-vs-code/"
+        },
+        {
+          "path": "/docs/figma-mcp-server/write-effective-prompts",
+          "title": "Write effective prompts to guide the AI",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/write-effective-prompts/"
+        }
+      ]
+    },
+    "plugins": {
+      "count": 450,
+      "pages": [
+        {
+          "path": "/docs/plugins",
+          "title": "Introduction",
+          "url": "https://developers.figma.com/docs/plugins/"
+        },
+        {
+          "path": "/docs/plugins/accessing-document",
+          "title": "Accessing the Document",
+          "url": "https://developers.figma.com/docs/plugins/accessing-document/"
+        },
+        {
+          "path": "/docs/plugins/adding-pattern-fills-and-strokes",
+          "title": "Adding Pattern Fills and Strokes",
+          "url": "https://developers.figma.com/docs/plugins/adding-pattern-fills-and-strokes/"
+        },
+        {
+          "path": "/docs/plugins/api/Action",
+          "title": "Action",
+          "url": "https://developers.figma.com/docs/plugins/api/Action/"
+        },
+        {
+          "path": "/docs/plugins/api/ActiveUser",
+          "title": "ActiveUser",
+          "url": "https://developers.figma.com/docs/plugins/api/ActiveUser/"
+        },
+        {
+          "path": "/docs/plugins/api/Annotation",
+          "title": "Annotation",
+          "url": "https://developers.figma.com/docs/plugins/api/Annotation/"
+        },
+        {
+          "path": "/docs/plugins/api/AnnotationCategory",
+          "title": "AnnotationCategory",
+          "url": "https://developers.figma.com/docs/plugins/api/AnnotationCategory/"
+        },
+        {
+          "path": "/docs/plugins/api/AnnotationCategoryColor",
+          "title": "AnnotationCategoryColor",
+          "url": "https://developers.figma.com/docs/plugins/api/AnnotationCategoryColor/"
+        },
+        {
+          "path": "/docs/plugins/api/AnnotationProperty",
+          "title": "AnnotationProperty",
+          "url": "https://developers.figma.com/docs/plugins/api/AnnotationProperty/"
+        },
+        {
+          "path": "/docs/plugins/api/api-errors",
+          "title": "API Errors",
+          "url": "https://developers.figma.com/docs/plugins/api/api-errors/"
+        },
+        {
+          "path": "/docs/plugins/api/api-reference",
+          "title": "API Reference",
+          "url": "https://developers.figma.com/docs/plugins/api/api-reference/"
+        },
+        {
+          "path": "/docs/plugins/api/ArcData",
+          "title": "ArcData",
+          "url": "https://developers.figma.com/docs/plugins/api/ArcData/"
+        },
+        {
+          "path": "/docs/plugins/api/BaseStyle",
+          "title": "BaseStyle",
+          "url": "https://developers.figma.com/docs/plugins/api/BaseStyle/"
+        },
+        {
+          "path": "/docs/plugins/api/BaseUser",
+          "title": "BaseUser",
+          "url": "https://developers.figma.com/docs/plugins/api/BaseUser/"
+        },
+        {
+          "path": "/docs/plugins/api/BlendMode",
+          "title": "BlendMode",
+          "url": "https://developers.figma.com/docs/plugins/api/BlendMode/"
+        },
+        {
+          "path": "/docs/plugins/api/BooleanOperationNode",
+          "title": "BooleanOperationNode",
+          "url": "https://developers.figma.com/docs/plugins/api/BooleanOperationNode/"
+        },
+        {
+          "path": "/docs/plugins/api/BuzzAssetType",
+          "title": "BuzzAssetType",
+          "url": "https://developers.figma.com/docs/plugins/api/BuzzAssetType/"
+        },
+        {
+          "path": "/docs/plugins/api/BuzzMediaField",
+          "title": "BuzzMediaField",
+          "url": "https://developers.figma.com/docs/plugins/api/BuzzMediaField/"
+        },
+        {
+          "path": "/docs/plugins/api/BuzzTextField",
+          "title": "BuzzTextField",
+          "url": "https://developers.figma.com/docs/plugins/api/BuzzTextField/"
+        },
+        {
+          "path": "/docs/plugins/api/CanvasViewChangeEvent",
+          "title": "CanvasViewChangeEvent",
+          "url": "https://developers.figma.com/docs/plugins/api/CanvasViewChangeEvent/"
+        },
+        {
+          "path": "/docs/plugins/api/CodeBlockNode",
+          "title": "CodeBlockNode",
+          "url": "https://developers.figma.com/docs/plugins/api/CodeBlockNode/"
+        },
+        {
+          "path": "/docs/plugins/api/CodegenEvent",
+          "title": "CodegenEvent",
+          "url": "https://developers.figma.com/docs/plugins/api/CodegenEvent/"
+        },
+        {
+          "path": "/docs/plugins/api/CodegenPreference",
+          "title": "CodegenPreference",
+          "url": "https://developers.figma.com/docs/plugins/api/CodegenPreference/"
+        },
+        {
+          "path": "/docs/plugins/api/CodegenPreferencesEvent",
+          "title": "CodegenPreferencesEvent",
+          "url": "https://developers.figma.com/docs/plugins/api/CodegenPreferencesEvent/"
+        },
+        {
+          "path": "/docs/plugins/api/CodegenResult",
+          "title": "CodegenResult",
+          "url": "https://developers.figma.com/docs/plugins/api/CodegenResult/"
+        },
+        {
+          "path": "/docs/plugins/api/CodeLanguage",
+          "title": "CodeLanguage",
+          "url": "https://developers.figma.com/docs/plugins/api/CodeLanguage/"
+        },
+        {
+          "path": "/docs/plugins/api/CodeSyntaxPlatform",
+          "title": "CodeSyntaxPlatform",
+          "url": "https://developers.figma.com/docs/plugins/api/CodeSyntaxPlatform/"
+        },
+        {
+          "path": "/docs/plugins/api/ColorPalette",
+          "title": "ColorPalette",
+          "url": "https://developers.figma.com/docs/plugins/api/ColorPalette/"
+        },
+        {
+          "path": "/docs/plugins/api/ColorPalettes",
+          "title": "ColorPalettes",
+          "url": "https://developers.figma.com/docs/plugins/api/ColorPalettes/"
+        },
+        {
+          "path": "/docs/plugins/api/ComplexStrokeProperties",
+          "title": "ComplexStrokeProperties",
+          "url": "https://developers.figma.com/docs/plugins/api/ComplexStrokeProperties/"
+        },
+        {
+          "path": "/docs/plugins/api/ComponentNode",
+          "title": "ComponentNode",
+          "url": "https://developers.figma.com/docs/plugins/api/ComponentNode/"
+        },
+        {
+          "path": "/docs/plugins/api/ComponentProperties",
+          "title": "ComponentProperties",
+          "url": "https://developers.figma.com/docs/plugins/api/ComponentProperties/"
+        },
+        {
+          "path": "/docs/plugins/api/ComponentPropertyDefinitions",
+          "title": "ComponentPropertyDefinitions",
+          "url": "https://developers.figma.com/docs/plugins/api/ComponentPropertyDefinitions/"
+        },
+        {
+          "path": "/docs/plugins/api/ComponentPropertyOptions",
+          "title": "ComponentPropertyOptions",
+          "url": "https://developers.figma.com/docs/plugins/api/ComponentPropertyOptions/"
+        },
+        {
+          "path": "/docs/plugins/api/ComponentPropertyType",
+          "title": "ComponentPropertyType",
+          "url": "https://developers.figma.com/docs/plugins/api/ComponentPropertyType/"
+        },
+        {
+          "path": "/docs/plugins/api/ComponentSetNode",
+          "title": "ComponentSetNode",
+          "url": "https://developers.figma.com/docs/plugins/api/ComponentSetNode/"
+        },
+        {
+          "path": "/docs/plugins/api/ConnectorEndpoint",
+          "title": "ConnectorEndpoint",
+          "url": "https://developers.figma.com/docs/plugins/api/ConnectorEndpoint/"
+        },
+        {
+          "path": "/docs/plugins/api/ConnectorNode",
+          "title": "ConnectorNode",
+          "url": "https://developers.figma.com/docs/plugins/api/ConnectorNode/"
+        },
+        {
+          "path": "/docs/plugins/api/ConnectorStrokeCap",
+          "title": "ConnectorStrokeCap",
+          "url": "https://developers.figma.com/docs/plugins/api/ConnectorStrokeCap/"
+        },
+        {
+          "path": "/docs/plugins/api/Constraints",
+          "title": "Constraints",
+          "url": "https://developers.figma.com/docs/plugins/api/Constraints/"
+        },
+        {
+          "path": "/docs/plugins/api/data-types",
+          "title": "Data Types",
+          "url": "https://developers.figma.com/docs/plugins/api/data-types/"
+        },
+        {
+          "path": "/docs/plugins/api/DetachedInfo",
+          "title": "DetachedInfo",
+          "url": "https://developers.figma.com/docs/plugins/api/DetachedInfo/"
+        },
+        {
+          "path": "/docs/plugins/api/DevResource",
+          "title": "DevResource",
+          "url": "https://developers.figma.com/docs/plugins/api/DevResource/"
+        },
+        {
+          "path": "/docs/plugins/api/DevStatus",
+          "title": "DevStatus",
+          "url": "https://developers.figma.com/docs/plugins/api/DevStatus/"
+        },
+        {
+          "path": "/docs/plugins/api/DocumentationLink",
+          "title": "DocumentationLink",
+          "url": "https://developers.figma.com/docs/plugins/api/DocumentationLink/"
+        },
+        {
+          "path": "/docs/plugins/api/DocumentChange",
+          "title": "DocumentChange",
+          "url": "https://developers.figma.com/docs/plugins/api/DocumentChange/"
+        },
+        {
+          "path": "/docs/plugins/api/DocumentChangeEvent",
+          "title": "DocumentChangeEvent",
+          "url": "https://developers.figma.com/docs/plugins/api/DocumentChangeEvent/"
+        },
+        {
+          "path": "/docs/plugins/api/DocumentNode",
+          "title": "DocumentNode",
+          "url": "https://developers.figma.com/docs/plugins/api/DocumentNode/"
+        },
+        {
+          "path": "/docs/plugins/api/DropEvent",
+          "title": "DropEvent",
+          "url": "https://developers.figma.com/docs/plugins/api/DropEvent/"
+        },
+        {
+          "path": "/docs/plugins/api/Effect",
+          "title": "Effect",
+          "url": "https://developers.figma.com/docs/plugins/api/Effect/"
+        },
+        {
+          "path": "/docs/plugins/api/EffectStyle",
+          "title": "EffectStyle",
+          "url": "https://developers.figma.com/docs/plugins/api/EffectStyle/"
+        },
+        {
+          "path": "/docs/plugins/api/EllipseNode",
+          "title": "EllipseNode",
+          "url": "https://developers.figma.com/docs/plugins/api/EllipseNode/"
+        },
+        {
+          "path": "/docs/plugins/api/EmbedData",
+          "title": "EmbedData",
+          "url": "https://developers.figma.com/docs/plugins/api/EmbedData/"
+        },
+        {
+          "path": "/docs/plugins/api/EmbedNode",
+          "title": "EmbedNode",
+          "url": "https://developers.figma.com/docs/plugins/api/EmbedNode/"
+        },
+        {
+          "path": "/docs/plugins/api/ExportSettings",
+          "title": "ExportSettings",
+          "url": "https://developers.figma.com/docs/plugins/api/ExportSettings/"
+        },
+        {
+          "path": "/docs/plugins/api/ExtendedVariableCollection",
+          "title": "ExtendedVariableCollection",
+          "url": "https://developers.figma.com/docs/plugins/api/ExtendedVariableCollection/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-annotations",
+          "title": "figma.annotations",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-annotations/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-buzz",
+          "title": "figma.buzz",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-buzz/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-clientStorage",
+          "title": "figma.clientStorage",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-clientStorage/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-codegen",
+          "title": "figma.codegen",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-codegen/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-constants",
+          "title": "figma.constants",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-constants/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-parameters",
+          "title": "figma.parameters",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-parameters/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-payments",
+          "title": "figma.payments",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-payments/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-teamlibrary",
+          "title": "figma.teamLibrary",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-teamlibrary/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-textreview",
+          "title": "figma.textreview",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-textreview/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-timer",
+          "title": "figma.timer",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-timer/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-ui",
+          "title": "figma.ui",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-ui/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-util",
+          "title": "figma.util",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-util/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-variables",
+          "title": "figma.variables",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-variables/"
+        },
+        {
+          "path": "/docs/plugins/api/figma-viewport",
+          "title": "figma.viewport",
+          "url": "https://developers.figma.com/docs/plugins/api/figma-viewport/"
+        },
+        {
+          "path": "/docs/plugins/api/figma",
+          "title": "figma",
+          "url": "https://developers.figma.com/docs/plugins/api/figma/"
+        },
+        {
+          "path": "/docs/plugins/api/FindAllCriteria",
+          "title": "FindAllCriteria",
+          "url": "https://developers.figma.com/docs/plugins/api/FindAllCriteria/"
+        },
+        {
+          "path": "/docs/plugins/api/FontName",
+          "title": "FontName",
+          "url": "https://developers.figma.com/docs/plugins/api/FontName/"
+        },
+        {
+          "path": "/docs/plugins/api/FontStyle",
+          "title": "FontStyle",
+          "url": "https://developers.figma.com/docs/plugins/api/FontStyle/"
+        },
+        {
+          "path": "/docs/plugins/api/FrameNode",
+          "title": "FrameNode",
+          "url": "https://developers.figma.com/docs/plugins/api/FrameNode/"
+        },
+        {
+          "path": "/docs/plugins/api/global-objects",
+          "title": "Global Objects",
+          "url": "https://developers.figma.com/docs/plugins/api/global-objects/"
+        },
+        {
+          "path": "/docs/plugins/api/GridStyle",
+          "title": "GridStyle",
+          "url": "https://developers.figma.com/docs/plugins/api/GridStyle/"
+        },
+        {
+          "path": "/docs/plugins/api/GridTrackSize",
+          "title": "GridTrackSize",
+          "url": "https://developers.figma.com/docs/plugins/api/GridTrackSize/"
+        },
+        {
+          "path": "/docs/plugins/api/GroupNode",
+          "title": "GroupNode",
+          "url": "https://developers.figma.com/docs/plugins/api/GroupNode/"
+        },
+        {
+          "path": "/docs/plugins/api/Guide",
+          "title": "Guide",
+          "url": "https://developers.figma.com/docs/plugins/api/Guide/"
+        },
+        {
+          "path": "/docs/plugins/api/HandleMirroring",
+          "title": "HandleMirroring",
+          "url": "https://developers.figma.com/docs/plugins/api/HandleMirroring/"
+        },
+        {
+          "path": "/docs/plugins/api/HighlightNode",
+          "title": "HighlightNode",
+          "url": "https://developers.figma.com/docs/plugins/api/HighlightNode/"
+        },
+        {
+          "path": "/docs/plugins/api/HyperlinkTarget",
+          "title": "HyperlinkTarget",
+          "url": "https://developers.figma.com/docs/plugins/api/HyperlinkTarget/"
+        },
+        {
+          "path": "/docs/plugins/api/Image",
+          "title": "Image",
+          "url": "https://developers.figma.com/docs/plugins/api/Image/"
+        },
+        {
+          "path": "/docs/plugins/api/InferredAutoLayoutResult",
+          "title": "InferredAutoLayoutResult",
+          "url": "https://developers.figma.com/docs/plugins/api/InferredAutoLayoutResult/"
+        },
+        {
+          "path": "/docs/plugins/api/InheritedStyleField",
+          "title": "InheritedStyleField",
+          "url": "https://developers.figma.com/docs/plugins/api/InheritedStyleField/"
+        },
+        {
+          "path": "/docs/plugins/api/InstanceNode",
+          "title": "InstanceNode",
+          "url": "https://developers.figma.com/docs/plugins/api/InstanceNode/"
+        },
+        {
+          "path": "/docs/plugins/api/InstanceSwapPreferredValue",
+          "title": "InstanceSwapPreferredValue",
+          "url": "https://developers.figma.com/docs/plugins/api/InstanceSwapPreferredValue/"
+        },
+        {
+          "path": "/docs/plugins/api/InteractiveSlideElementNode",
+          "title": "InteractiveSlideElementNode",
+          "url": "https://developers.figma.com/docs/plugins/api/InteractiveSlideElementNode/"
+        },
+        {
+          "path": "/docs/plugins/api/LabelSublayer",
+          "title": "LabelSublayer",
+          "url": "https://developers.figma.com/docs/plugins/api/LabelSublayer/"
+        },
+        {
+          "path": "/docs/plugins/api/LayoutGrid",
+          "title": "LayoutGrid",
+          "url": "https://developers.figma.com/docs/plugins/api/LayoutGrid/"
+        },
+        {
+          "path": "/docs/plugins/api/LeadingTrim",
+          "title": "LeadingTrim",
+          "url": "https://developers.figma.com/docs/plugins/api/LeadingTrim/"
+        },
+        {
+          "path": "/docs/plugins/api/LetterSpacing",
+          "title": "LetterSpacing",
+          "url": "https://developers.figma.com/docs/plugins/api/LetterSpacing/"
+        },
+        {
+          "path": "/docs/plugins/api/LibraryVariable",
+          "title": "LibraryVariable",
+          "url": "https://developers.figma.com/docs/plugins/api/LibraryVariable/"
+        },
+        {
+          "path": "/docs/plugins/api/LibraryVariableCollection",
+          "title": "LibraryVariableCollection",
+          "url": "https://developers.figma.com/docs/plugins/api/LibraryVariableCollection/"
+        },
+        {
+          "path": "/docs/plugins/api/LineHeight",
+          "title": "LineHeight",
+          "url": "https://developers.figma.com/docs/plugins/api/LineHeight/"
+        },
+        {
+          "path": "/docs/plugins/api/LineNode",
+          "title": "LineNode",
+          "url": "https://developers.figma.com/docs/plugins/api/LineNode/"
+        },
+        {
+          "path": "/docs/plugins/api/LinkUnfurlData",
+          "title": "LinkUnfurlData",
+          "url": "https://developers.figma.com/docs/plugins/api/LinkUnfurlData/"
+        },
+        {
+          "path": "/docs/plugins/api/LinkUnfurlNode",
+          "title": "LinkUnfurlNode",
+          "url": "https://developers.figma.com/docs/plugins/api/LinkUnfurlNode/"
+        },
+        {
+          "path": "/docs/plugins/api/MaskType",
+          "title": "MaskType",
+          "url": "https://developers.figma.com/docs/plugins/api/MaskType/"
+        },
+        {
+          "path": "/docs/plugins/api/Measurement",
+          "title": "Measurement",
+          "url": "https://developers.figma.com/docs/plugins/api/Measurement/"
+        },
+        {
+          "path": "/docs/plugins/api/MeasurementOffset",
+          "title": "MeasurementOffset",
+          "url": "https://developers.figma.com/docs/plugins/api/MeasurementOffset/"
+        },
+        {
+          "path": "/docs/plugins/api/MeasurementSide",
+          "title": "MeasurementSide",
+          "url": "https://developers.figma.com/docs/plugins/api/MeasurementSide/"
+        },
+        {
+          "path": "/docs/plugins/api/MediaData",
+          "title": "MediaData",
+          "url": "https://developers.figma.com/docs/plugins/api/MediaData/"
+        },
+        {
+          "path": "/docs/plugins/api/MediaNode",
+          "title": "MediaNode",
+          "url": "https://developers.figma.com/docs/plugins/api/MediaNode/"
+        },
+        {
+          "path": "/docs/plugins/api/node-properties",
+          "title": "Shared Node Properties",
+          "url": "https://developers.figma.com/docs/plugins/api/node-properties/"
+        },
+        {
+          "path": "/docs/plugins/api/NodeChange",
+          "title": "NodeChange",
+          "url": "https://developers.figma.com/docs/plugins/api/NodeChange/"
+        },
+        {
+          "path": "/docs/plugins/api/NodeChangeEvent",
+          "title": "NodeChangeEvent",
+          "url": "https://developers.figma.com/docs/plugins/api/NodeChangeEvent/"
+        },
+        {
+          "path": "/docs/plugins/api/NodeChangeProperty",
+          "title": "NodeChangeProperty",
+          "url": "https://developers.figma.com/docs/plugins/api/NodeChangeProperty/"
+        },
+        {
+          "path": "/docs/plugins/api/nodes",
+          "title": "Node Types",
+          "url": "https://developers.figma.com/docs/plugins/api/nodes/"
+        },
+        {
+          "path": "/docs/plugins/api/OpenTypeFeature",
+          "title": "OpenTypeFeature",
+          "url": "https://developers.figma.com/docs/plugins/api/OpenTypeFeature/"
+        },
+        {
+          "path": "/docs/plugins/api/OverflowDirection",
+          "title": "OverflowDirection",
+          "url": "https://developers.figma.com/docs/plugins/api/OverflowDirection/"
+        },
+        {
+          "path": "/docs/plugins/api/Overlay",
+          "title": "Overlay",
+          "url": "https://developers.figma.com/docs/plugins/api/Overlay/"
+        },
+        {
+          "path": "/docs/plugins/api/PageNode",
+          "title": "PageNode",
+          "url": "https://developers.figma.com/docs/plugins/api/PageNode/"
+        },
+        {
+          "path": "/docs/plugins/api/Paint",
+          "title": "Paint",
+          "url": "https://developers.figma.com/docs/plugins/api/Paint/"
+        },
+        {
+          "path": "/docs/plugins/api/PaintStyle",
+          "title": "PaintStyle",
+          "url": "https://developers.figma.com/docs/plugins/api/PaintStyle/"
+        },
+        {
+          "path": "/docs/plugins/api/PolygonNode",
+          "title": "PolygonNode",
+          "url": "https://developers.figma.com/docs/plugins/api/PolygonNode/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/ComponentPropertiesMixin-componentpropertydefinitions",
+          "title": "componentPropertyDefinitions",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/ComponentPropertiesMixin-componentpropertydefinitions/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/ConnectorNode-rotation",
+          "title": "rotation",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/ConnectorNode-rotation/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/DocumentNode-findall",
+          "title": "findAll",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/DocumentNode-findall/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/DocumentNode-findchild",
+          "title": "findChild",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/DocumentNode-findchild/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/DocumentNode-findchildren",
+          "title": "findChildren",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/DocumentNode-findchildren/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/DocumentNode-findone",
+          "title": "findOne",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/DocumentNode-findone/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/DocumentNode-findwidgetnodesbywidgetid",
+          "title": "findWidgetNodesByWidgetId",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/DocumentNode-findwidgetnodesbywidgetid/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/ExplicitVariableModesMixin-clearexplicitvariablemodeforcollection",
+          "title": "clearExplicitVariableModeForCollection",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/ExplicitVariableModesMixin-clearexplicitvariablemodeforcollection/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/ExplicitVariableModesMixin-setexplicitvariablemodeforcollection",
+          "title": "setExplicitVariableModeForCollection",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/ExplicitVariableModesMixin-setexplicitvariablemodeforcollection/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-annotations-addannotationcategoryasync",
+          "title": "addAnnotationCategoryAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-annotations-addannotationcategoryasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-annotations-getannotationcategorybyidasync",
+          "title": "getAnnotationCategoryByIdAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-annotations-getannotationcategorybyidasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-buzz-createframe",
+          "title": "createFrame",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-buzz-createframe/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-buzz-createinstance",
+          "title": "createInstance",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-buzz-createinstance/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-buzz-getbuzzassettypefornode",
+          "title": "getBuzzAssetTypeForNode",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-buzz-getbuzzassettypefornode/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-buzz-getmediacontent",
+          "title": "getMediaContent",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-buzz-getmediacontent/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-buzz-gettextcontent",
+          "title": "getTextContent",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-buzz-gettextcontent/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-buzz-setbuzzassettypefornode",
+          "title": "setBuzzAssetTypeForNode",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-buzz-setbuzzassettypefornode/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-buzz-smartresize",
+          "title": "smartResize",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-buzz-smartresize/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-closeplugin",
+          "title": "closePlugin",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-closeplugin/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-codegen-on",
+          "title": "on",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-codegen-on/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-combineasvariants",
+          "title": "combineAsVariants",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-combineasvariants/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-commitundo",
+          "title": "commitUndo",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-commitundo/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-constants-colors",
+          "title": "colors",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-constants-colors/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createbooleanoperation",
+          "title": "createBooleanOperation",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createbooleanoperation/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createcanvasrow",
+          "title": "createCanvasRow",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createcanvasrow/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createcomponent",
+          "title": "createComponent",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createcomponent/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createcomponentfromnode",
+          "title": "createComponentFromNode",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createcomponentfromnode/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createconnector",
+          "title": "createConnector",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createconnector/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createellipse",
+          "title": "createEllipse",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createellipse/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createframe",
+          "title": "createFrame",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createframe/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-creategif",
+          "title": "createGif",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-creategif/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createimage",
+          "title": "createImage",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createimage/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createimageasync",
+          "title": "createImageAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createimageasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createline",
+          "title": "createLine",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createline/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createlinkpreviewasync",
+          "title": "createLinkPreviewAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createlinkpreviewasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createnodefromjsxasync",
+          "title": "createNodeFromJSXAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createnodefromjsxasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createpage",
+          "title": "createPage",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createpage/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createpagedivider",
+          "title": "createPageDivider",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createpagedivider/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createpolygon",
+          "title": "createPolygon",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createpolygon/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createrectangle",
+          "title": "createRectangle",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createrectangle/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createshapewithtext",
+          "title": "createShapeWithText",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createshapewithtext/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createslice",
+          "title": "createSlice",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createslice/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createslide",
+          "title": "createSlide",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createslide/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createsliderow",
+          "title": "createSlideRow",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createsliderow/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createstar",
+          "title": "createStar",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createstar/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createsticky",
+          "title": "createSticky",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createsticky/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createtable",
+          "title": "createTable",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createtable/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createtext",
+          "title": "createText",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createtext/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createtextpath",
+          "title": "createTextPath",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createtextpath/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createvector",
+          "title": "createVector",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createvector/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-createvideoasync",
+          "title": "createVideoAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-createvideoasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-flatten",
+          "title": "flatten",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-flatten/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-getcanvasgrid",
+          "title": "getCanvasGrid",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-getcanvasgrid/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-getslidegrid",
+          "title": "getSlideGrid",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-getslidegrid/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-group",
+          "title": "group",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-group/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-loadbrushesasync",
+          "title": "loadBrushesAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-loadbrushesasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-loadfontasync",
+          "title": "loadFontAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-loadfontasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-mixed",
+          "title": "mixed",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-mixed/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-mode",
+          "title": "mode",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-mode/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-movenodestocoord",
+          "title": "moveNodesToCoord",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-movenodestocoord/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-notify",
+          "title": "notify",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-notify/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-off",
+          "title": "off",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-off/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-on",
+          "title": "on",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-on/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-openexternal",
+          "title": "openExternal",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-openexternal/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-saveversionhistoryasync",
+          "title": "saveVersionHistoryAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-saveversionhistoryasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-setcanvasgrid",
+          "title": "setCanvasGrid",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-setcanvasgrid/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-setslidegrid",
+          "title": "setSlideGrid",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-setslidegrid/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-showui",
+          "title": "showUI",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-showui/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-skipinvisibleinstancechildren",
+          "title": "skipInvisibleInstanceChildren",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-skipinvisibleinstancechildren/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-teamlibrary-getavailablelibraryvariablecollectionsasync",
+          "title": "getAvailableLibraryVariableCollectionsAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-teamlibrary-getavailablelibraryvariablecollectionsasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-teamlibrary-getvariablesinlibrarycollectionasync",
+          "title": "getVariablesInLibraryCollectionAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-teamlibrary-getvariablesinlibrarycollectionasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-transformgroup",
+          "title": "transformGroup",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-transformgroup/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-ui-on",
+          "title": "on",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-ui-on/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-ui-onmessage",
+          "title": "onmessage",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-ui-onmessage/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-ui-postmessage",
+          "title": "postMessage",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-ui-postmessage/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-ungroup",
+          "title": "ungroup",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-ungroup/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-util-normalizemarkdown",
+          "title": "normalizeMarkdown",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-util-normalizemarkdown/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-util-rgb",
+          "title": "rgb",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-util-rgb/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-util-rgba",
+          "title": "rgba",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-util-rgba/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-util-solidpaint",
+          "title": "solidPaint",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-util-solidpaint/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-variables-createvariable",
+          "title": "createVariable",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-variables-createvariable/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-variables-createvariablecollection",
+          "title": "createVariableCollection",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-variables-createvariablecollection/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-variables-extendlibrarycollectionbykeyasync",
+          "title": "extendLibraryCollectionByKeyAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-variables-extendlibrarycollectionbykeyasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-variables-getlocalvariables",
+          "title": "getLocalVariables",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-variables-getlocalvariables/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-variables-getlocalvariablesasync",
+          "title": "getLocalVariablesAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-variables-getlocalvariablesasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-variables-getvariablebyid",
+          "title": "getVariableById",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-variables-getvariablebyid/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-variables-getvariablebyidasync",
+          "title": "getVariableByIdAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-variables-getvariablebyidasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-variables-getvariablecollectionbyid",
+          "title": "getVariableCollectionById",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-variables-getvariablecollectionbyid/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-variables-getvariablecollectionbyidasync",
+          "title": "getVariableCollectionByIdAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-variables-getvariablecollectionbyidasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-variables-importvariablebykeyasync",
+          "title": "importVariableByKeyAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-variables-importvariablebykeyasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-viewport-canvasview",
+          "title": "canvasView",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-viewport-canvasview/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-viewport-slidesview",
+          "title": "slidesView",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-viewport-slidesview/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/figma-viewport-zoom",
+          "title": "zoom",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/figma-viewport-zoom/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/global-fetch",
+          "title": "fetch",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/global-fetch/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/InstanceNode-scalefactor",
+          "title": "scaleFactor",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/InstanceNode-scalefactor/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/InstanceNode-swapcomponent",
+          "title": "swapComponent",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/InstanceNode-swapcomponent/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/MediaNode-resize",
+          "title": "resize",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/MediaNode-resize/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/MediaNode-resizewithoutconstraints",
+          "title": "resizeWithoutConstraints",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/MediaNode-resizewithoutconstraints/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-adddevresourceasync",
+          "title": "addDevResourceAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-adddevresourceasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-appendchild",
+          "title": "appendChild",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-appendchild/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-appendchildat",
+          "title": "appendChildAt",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-appendchildat/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-children",
+          "title": "children",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-children/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-complexstrokeproperties",
+          "title": "complexStrokeProperties",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-complexstrokeproperties/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-constraints",
+          "title": "constraints",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-constraints/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-cornerradius",
+          "title": "cornerRadius",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-cornerradius/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-cornersmoothing",
+          "title": "cornerSmoothing",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-cornersmoothing/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-counteraxisaligncontent",
+          "title": "counterAxisAlignContent",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-counteraxisaligncontent/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-counteraxisalignitems",
+          "title": "counterAxisAlignItems",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-counteraxisalignitems/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-counteraxissizingmode",
+          "title": "counterAxisSizingMode",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-counteraxissizingmode/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-counteraxisspacing",
+          "title": "counterAxisSpacing",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-counteraxisspacing/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-deletedevresourceasync",
+          "title": "deleteDevResourceAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-deletedevresourceasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-description",
+          "title": "description",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-description/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-descriptionmarkdown",
+          "title": "descriptionMarkdown",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-descriptionmarkdown/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-documentationlinks",
+          "title": "documentationLinks",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-documentationlinks/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-editdevresourceasync",
+          "title": "editDevResourceAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-editdevresourceasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-exportasync",
+          "title": "exportAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-exportasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-fills",
+          "title": "fills",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-fills/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-fillstyleid",
+          "title": "fillStyleId",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-fillstyleid/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-findall",
+          "title": "findAll",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-findall/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-findallwithcriteria",
+          "title": "findAllWithCriteria",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-findallwithcriteria/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-findchild",
+          "title": "findChild",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-findchild/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-findchildren",
+          "title": "findChildren",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-findchildren/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-findone",
+          "title": "findOne",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-findone/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-findwidgetnodesbywidgetid",
+          "title": "findWidgetNodesByWidgetId",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-findwidgetnodesbywidgetid/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-getdevresourcesasync",
+          "title": "getDevResourcesAsync",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-getdevresourcesasync/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridchildhorizontalalign",
+          "title": "gridChildHorizontalAlign",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridchildhorizontalalign/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridchildverticalalign",
+          "title": "gridChildVerticalAlign",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridchildverticalalign/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridcolumnanchorindex",
+          "title": "gridColumnAnchorIndex",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridcolumnanchorindex/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridcolumncount",
+          "title": "gridColumnCount",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridcolumncount/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridcolumngap",
+          "title": "gridColumnGap",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridcolumngap/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridcolumnsizes",
+          "title": "gridColumnSizes",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridcolumnsizes/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridcolumnspan",
+          "title": "gridColumnSpan",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridcolumnspan/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridrowanchorindex",
+          "title": "gridRowAnchorIndex",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridrowanchorindex/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridrowcount",
+          "title": "gridRowCount",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridrowcount/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridrowgap",
+          "title": "gridRowGap",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridrowgap/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridrowsizes",
+          "title": "gridRowSizes",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridrowsizes/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-gridrowspan",
+          "title": "gridRowSpan",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-gridrowspan/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-id",
+          "title": "id",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-id/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-inferredvariables",
+          "title": "inferredVariables",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-inferredvariables/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-insertchild",
+          "title": "insertChild",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-insertchild/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-ismask",
+          "title": "isMask",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-ismask/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-itemreversezindex",
+          "title": "itemReverseZIndex",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-itemreversezindex/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-itemspacing",
+          "title": "itemSpacing",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-itemspacing/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-layoutalign",
+          "title": "layoutAlign",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-layoutalign/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-layoutgrow",
+          "title": "layoutGrow",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-layoutgrow/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-layoutmode",
+          "title": "layoutMode",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-layoutmode/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-layoutpositioning",
+          "title": "layoutPositioning",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-layoutpositioning/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-layoutsizinghorizontal",
+          "title": "layoutSizingHorizontal",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-layoutsizinghorizontal/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-layoutsizingvertical",
+          "title": "layoutSizingVertical",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-layoutsizingvertical/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-layoutwrap",
+          "title": "layoutWrap",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-layoutwrap/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-locked",
+          "title": "locked",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-locked/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-name",
+          "title": "name",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-name/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-numberoffixedchildren",
+          "title": "numberOfFixedChildren",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-numberoffixedchildren/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-overflowdirection",
+          "title": "overflowDirection",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-overflowdirection/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-parent",
+          "title": "parent",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-parent/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-primaryaxisalignitems",
+          "title": "primaryAxisAlignItems",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-primaryaxisalignitems/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-primaryaxissizingmode",
+          "title": "primaryAxisSizingMode",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-primaryaxissizingmode/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-reactions",
+          "title": "reactions",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-reactions/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-relativetransform",
+          "title": "relativeTransform",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-relativetransform/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-remove",
+          "title": "remove",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-remove/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-removed",
+          "title": "removed",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-removed/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-rescale",
+          "title": "rescale",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-rescale/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-resize",
+          "title": "resize",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-resize/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-resizewithoutconstraints",
+          "title": "resizeWithoutConstraints",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-resizewithoutconstraints/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-resolvedvariablemodes",
+          "title": "resolvedVariableModes",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-resolvedvariablemodes/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-rotation",
+          "title": "rotation",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-rotation/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-setboundvariable",
+          "title": "setBoundVariable",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-setboundvariable/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-setgridchildposition",
+          "title": "setGridChildPosition",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-setgridchildposition/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-setplugindata",
+          "title": "setPluginData",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-setplugindata/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-setrelaunchdata",
+          "title": "setRelaunchData",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-setrelaunchdata/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-setsharedplugindata",
+          "title": "setSharedPluginData",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-setsharedplugindata/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-strokealign",
+          "title": "strokeAlign",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-strokealign/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-strokecap",
+          "title": "strokeCap",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-strokecap/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-strokejoin",
+          "title": "strokeJoin",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-strokejoin/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-strokes",
+          "title": "strokes",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-strokes/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-strokesincludedinlayout",
+          "title": "strokesIncludedInLayout",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-strokesincludedinlayout/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-stucknodes",
+          "title": "stuckNodes",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-stucknodes/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-stuckto",
+          "title": "stuckTo",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-stuckto/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-targetaspectratio",
+          "title": "targetAspectRatio",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-targetaspectratio/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-tostring",
+          "title": "toString",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-tostring/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-variablewidthstrokeproperties",
+          "title": "variableWidthStrokeProperties",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-variablewidthstrokeproperties/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-variantproperties",
+          "title": "variantProperties",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-variantproperties/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-visible",
+          "title": "visible",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-visible/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-x",
+          "title": "x",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-x/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/nodes-y",
+          "title": "y",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-y/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/PageNode-flowstartingpoints",
+          "title": "flowStartingPoints",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/PageNode-flowstartingpoints/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/PageNode-focusednode",
+          "title": "focusedNode",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/PageNode-focusednode/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/PageNode-focusedslide",
+          "title": "focusedSlide",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/PageNode-focusedslide/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/PageNode-guides",
+          "title": "guides",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/PageNode-guides/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/PageNode-off",
+          "title": "off",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/PageNode-off/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/PageNode-on",
+          "title": "on",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/PageNode-on/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/PageNode-selectedtextrange",
+          "title": "selectedTextRange",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/PageNode-selectedtextrange/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/PageNode-selection",
+          "title": "selection",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/PageNode-selection/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/SectionNode-resizewithoutconstraints",
+          "title": "resizeWithoutConstraints",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/SectionNode-resizewithoutconstraints/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/ShapeWithTextNode-rescale",
+          "title": "rescale",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/ShapeWithTextNode-rescale/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/ShapeWithTextNode-resize",
+          "title": "resize",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/ShapeWithTextNode-resize/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/ShapeWithTextNode-rotation",
+          "title": "rotation",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/ShapeWithTextNode-rotation/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TableNode-cellat",
+          "title": "cellAt",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TableNode-cellat/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TableNode-insertcolumn",
+          "title": "insertColumn",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TableNode-insertcolumn/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TableNode-insertrow",
+          "title": "insertRow",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TableNode-insertrow/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TableNode-movecolumn",
+          "title": "moveColumn",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TableNode-movecolumn/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TableNode-moverow",
+          "title": "moveRow",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TableNode-moverow/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TableNode-removecolumn",
+          "title": "removeColumn",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TableNode-removecolumn/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TableNode-removerow",
+          "title": "removeRow",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TableNode-removerow/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TableNode-resizecolumn",
+          "title": "resizeColumn",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TableNode-resizecolumn/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TableNode-resizerow",
+          "title": "resizeRow",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TableNode-resizerow/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextNode-autorename",
+          "title": "autoRename",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextNode-autorename/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextNode-characters",
+          "title": "characters",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextNode-characters/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextNode-deletecharacters",
+          "title": "deleteCharacters",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextNode-deletecharacters/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextNode-getstyledtextsegments",
+          "title": "getStyledTextSegments",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextNode-getstyledtextsegments/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextNode-insertcharacters",
+          "title": "insertCharacters",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextNode-insertcharacters/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextNode-maxlines",
+          "title": "maxLines",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextNode-maxlines/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextNode-opentypefeatures",
+          "title": "openTypeFeatures",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextNode-opentypefeatures/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextNode-textautoresize",
+          "title": "textAutoResize",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextNode-textautoresize/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextNode-texttruncation",
+          "title": "textTruncation",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextNode-texttruncation/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextPathNode-autorename",
+          "title": "autoRename",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextPathNode-autorename/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/TextStyle-setboundvariable",
+          "title": "setBoundVariable",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/TextStyle-setboundvariable/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/Variable-hiddenfrompublishing",
+          "title": "hiddenFromPublishing",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/Variable-hiddenfrompublishing/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/Variable-resolveforconsumer",
+          "title": "resolveForConsumer",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/Variable-resolveforconsumer/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/Variable-scopes",
+          "title": "scopes",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/Variable-scopes/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/Variable-setvariablecodesyntax",
+          "title": "setVariableCodeSyntax",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/Variable-setvariablecodesyntax/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/VectorPath-data",
+          "title": "data",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/VectorPath-data/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/VectorPath-windingrule",
+          "title": "windingRule",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/VectorPath-windingrule/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/WidgetNode-clonewidget",
+          "title": "cloneWidget",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/WidgetNode-clonewidget/"
+        },
+        {
+          "path": "/docs/plugins/api/properties/WidgetNode-setwidgetsyncedstate",
+          "title": "setWidgetSyncedState",
+          "url": "https://developers.figma.com/docs/plugins/api/properties/WidgetNode-setwidgetsyncedstate/"
+        },
+        {
+          "path": "/docs/plugins/api/PublishStatus",
+          "title": "PublishStatus",
+          "url": "https://developers.figma.com/docs/plugins/api/PublishStatus/"
+        },
+        {
+          "path": "/docs/plugins/api/Reaction",
+          "title": "Reaction",
+          "url": "https://developers.figma.com/docs/plugins/api/Reaction/"
+        },
+        {
+          "path": "/docs/plugins/api/Rect",
+          "title": "Rect",
+          "url": "https://developers.figma.com/docs/plugins/api/Rect/"
+        },
+        {
+          "path": "/docs/plugins/api/RectangleNode",
+          "title": "RectangleNode",
+          "url": "https://developers.figma.com/docs/plugins/api/RectangleNode/"
+        },
+        {
+          "path": "/docs/plugins/api/RemovedNode",
+          "title": "RemovedNode",
+          "url": "https://developers.figma.com/docs/plugins/api/RemovedNode/"
+        },
+        {
+          "path": "/docs/plugins/api/RGB",
+          "title": "RGB/RGBA",
+          "url": "https://developers.figma.com/docs/plugins/api/RGB/"
+        },
+        {
+          "path": "/docs/plugins/api/RunEvent",
+          "title": "RunEvent",
+          "url": "https://developers.figma.com/docs/plugins/api/RunEvent/"
+        },
+        {
+          "path": "/docs/plugins/api/SectionNode",
+          "title": "SectionNode",
+          "url": "https://developers.figma.com/docs/plugins/api/SectionNode/"
+        },
+        {
+          "path": "/docs/plugins/api/ShapeWithTextNode",
+          "title": "ShapeWithTextNode",
+          "url": "https://developers.figma.com/docs/plugins/api/ShapeWithTextNode/"
+        },
+        {
+          "path": "/docs/plugins/api/SliceNode",
+          "title": "SliceNode",
+          "url": "https://developers.figma.com/docs/plugins/api/SliceNode/"
+        },
+        {
+          "path": "/docs/plugins/api/SlideGridNode",
+          "title": "SlideGridNode",
+          "url": "https://developers.figma.com/docs/plugins/api/SlideGridNode/"
+        },
+        {
+          "path": "/docs/plugins/api/SlideNode",
+          "title": "SlideNode",
+          "url": "https://developers.figma.com/docs/plugins/api/SlideNode/"
+        },
+        {
+          "path": "/docs/plugins/api/SlideRowNode",
+          "title": "SlideRowNode",
+          "url": "https://developers.figma.com/docs/plugins/api/SlideRowNode/"
+        },
+        {
+          "path": "/docs/plugins/api/SlidesViewChangeEvent",
+          "title": "SlidesViewChangeEvent",
+          "url": "https://developers.figma.com/docs/plugins/api/SlidesViewChangeEvent/"
+        },
+        {
+          "path": "/docs/plugins/api/SlideTransition",
+          "title": "SlideTransition",
+          "url": "https://developers.figma.com/docs/plugins/api/SlideTransition/"
+        },
+        {
+          "path": "/docs/plugins/api/StampNode",
+          "title": "StampNode",
+          "url": "https://developers.figma.com/docs/plugins/api/StampNode/"
+        },
+        {
+          "path": "/docs/plugins/api/StarNode",
+          "title": "StarNode",
+          "url": "https://developers.figma.com/docs/plugins/api/StarNode/"
+        },
+        {
+          "path": "/docs/plugins/api/StickyNode",
+          "title": "StickyNode",
+          "url": "https://developers.figma.com/docs/plugins/api/StickyNode/"
+        },
+        {
+          "path": "/docs/plugins/api/StrokeCap",
+          "title": "StrokeCap",
+          "url": "https://developers.figma.com/docs/plugins/api/StrokeCap/"
+        },
+        {
+          "path": "/docs/plugins/api/StrokeJoin",
+          "title": "StrokeJoin",
+          "url": "https://developers.figma.com/docs/plugins/api/StrokeJoin/"
+        },
+        {
+          "path": "/docs/plugins/api/StyleChange",
+          "title": "StyleChange",
+          "url": "https://developers.figma.com/docs/plugins/api/StyleChange/"
+        },
+        {
+          "path": "/docs/plugins/api/StyleChangeEvent",
+          "title": "StyleChangeEvent",
+          "url": "https://developers.figma.com/docs/plugins/api/StyleChangeEvent/"
+        },
+        {
+          "path": "/docs/plugins/api/StyleChangeProperty",
+          "title": "StyleChangeProperty",
+          "url": "https://developers.figma.com/docs/plugins/api/StyleChangeProperty/"
+        },
+        {
+          "path": "/docs/plugins/api/StyleConsumers",
+          "title": "StyleConsumers",
+          "url": "https://developers.figma.com/docs/plugins/api/StyleConsumers/"
+        },
+        {
+          "path": "/docs/plugins/api/StyledTextSegment",
+          "title": "StyledTextSegment",
+          "url": "https://developers.figma.com/docs/plugins/api/StyledTextSegment/"
+        },
+        {
+          "path": "/docs/plugins/api/TableCellNode",
+          "title": "TableCellNode",
+          "url": "https://developers.figma.com/docs/plugins/api/TableCellNode/"
+        },
+        {
+          "path": "/docs/plugins/api/TableNode",
+          "title": "TableNode",
+          "url": "https://developers.figma.com/docs/plugins/api/TableNode/"
+        },
+        {
+          "path": "/docs/plugins/api/TextCase",
+          "title": "TextCase",
+          "url": "https://developers.figma.com/docs/plugins/api/TextCase/"
+        },
+        {
+          "path": "/docs/plugins/api/TextDecoration",
+          "title": "TextDecoration",
+          "url": "https://developers.figma.com/docs/plugins/api/TextDecoration/"
+        },
+        {
+          "path": "/docs/plugins/api/TextDecorationColor",
+          "title": "TextDecorationColor",
+          "url": "https://developers.figma.com/docs/plugins/api/TextDecorationColor/"
+        },
+        {
+          "path": "/docs/plugins/api/TextDecorationOffset",
+          "title": "TextDecorationOffset",
+          "url": "https://developers.figma.com/docs/plugins/api/TextDecorationOffset/"
+        },
+        {
+          "path": "/docs/plugins/api/TextDecorationStyle",
+          "title": "TextDecorationStyle",
+          "url": "https://developers.figma.com/docs/plugins/api/TextDecorationStyle/"
+        },
+        {
+          "path": "/docs/plugins/api/TextDecorationThickness",
+          "title": "TextDecorationThickness",
+          "url": "https://developers.figma.com/docs/plugins/api/TextDecorationThickness/"
+        },
+        {
+          "path": "/docs/plugins/api/TextListOptions",
+          "title": "TextListOptions",
+          "url": "https://developers.figma.com/docs/plugins/api/TextListOptions/"
+        },
+        {
+          "path": "/docs/plugins/api/TextNode",
+          "title": "TextNode",
+          "url": "https://developers.figma.com/docs/plugins/api/TextNode/"
+        },
+        {
+          "path": "/docs/plugins/api/TextPathNode",
+          "title": "TextPathNode",
+          "url": "https://developers.figma.com/docs/plugins/api/TextPathNode/"
+        },
+        {
+          "path": "/docs/plugins/api/TextPathStartData",
+          "title": "TextPathStartData",
+          "url": "https://developers.figma.com/docs/plugins/api/TextPathStartData/"
+        },
+        {
+          "path": "/docs/plugins/api/TextReviewEvent",
+          "title": "TextReviewEvent",
+          "url": "https://developers.figma.com/docs/plugins/api/TextReviewEvent/"
+        },
+        {
+          "path": "/docs/plugins/api/TextReviewRange",
+          "title": "TextReviewRange",
+          "url": "https://developers.figma.com/docs/plugins/api/TextReviewRange/"
+        },
+        {
+          "path": "/docs/plugins/api/TextStyle",
+          "title": "TextStyle",
+          "url": "https://developers.figma.com/docs/plugins/api/TextStyle/"
+        },
+        {
+          "path": "/docs/plugins/api/TextStyleOverrides",
+          "title": "TextStyleOverrides",
+          "url": "https://developers.figma.com/docs/plugins/api/TextStyleOverrides/"
+        },
+        {
+          "path": "/docs/plugins/api/TextSublayer",
+          "title": "TextSublayer",
+          "url": "https://developers.figma.com/docs/plugins/api/TextSublayer/"
+        },
+        {
+          "path": "/docs/plugins/api/Transform",
+          "title": "Transform",
+          "url": "https://developers.figma.com/docs/plugins/api/Transform/"
+        },
+        {
+          "path": "/docs/plugins/api/TransformGroupNode",
+          "title": "TransformGroupNode",
+          "url": "https://developers.figma.com/docs/plugins/api/TransformGroupNode/"
+        },
+        {
+          "path": "/docs/plugins/api/TransformModifier",
+          "title": "Transform Modifiers",
+          "url": "https://developers.figma.com/docs/plugins/api/TransformModifier/"
+        },
+        {
+          "path": "/docs/plugins/api/Transition",
+          "title": "Transition",
+          "url": "https://developers.figma.com/docs/plugins/api/Transition/"
+        },
+        {
+          "path": "/docs/plugins/api/Trigger",
+          "title": "Trigger",
+          "url": "https://developers.figma.com/docs/plugins/api/Trigger/"
+        },
+        {
+          "path": "/docs/plugins/api/typings",
+          "title": "The Typings File",
+          "url": "https://developers.figma.com/docs/plugins/api/typings/"
+        },
+        {
+          "path": "/docs/plugins/api/User",
+          "title": "User",
+          "url": "https://developers.figma.com/docs/plugins/api/User/"
+        },
+        {
+          "path": "/docs/plugins/api/Variable",
+          "title": "Variable",
+          "url": "https://developers.figma.com/docs/plugins/api/Variable/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableAlias",
+          "title": "VariableAlias",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableAlias/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableBindableColorStopField",
+          "title": "VariableBindableColorStopField",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableBindableColorStopField/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableBindableEffectField",
+          "title": "VariableBindableEffectField",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableBindableEffectField/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableBindableEffectStyleField",
+          "title": "VariableBindableEffectStyleField",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableBindableEffectStyleField/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableBindableGridStyleField",
+          "title": "VariableBindableGridStyleField",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableBindableGridStyleField/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableBindableLayoutGridField",
+          "title": "VariableBindableLayoutGridField",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableBindableLayoutGridField/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableBindableNodeField",
+          "title": "VariableBindableNodeField",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableBindableNodeField/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableBindablePaintField",
+          "title": "VariableBindablePaintField",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableBindablePaintField/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableBindablePaintStyleField",
+          "title": "VariableBindablePaintStyleField",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableBindablePaintStyleField/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableBindableTextField",
+          "title": "VariableBindableTextField",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableBindableTextField/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableCollection",
+          "title": "VariableCollection",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableCollection/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableResolvedDataType",
+          "title": "VariableResolvedDataType",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableResolvedDataType/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableScope",
+          "title": "VariableScope",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableScope/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableValue",
+          "title": "VariableValue",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableValue/"
+        },
+        {
+          "path": "/docs/plugins/api/VariableWidthStrokeProperties",
+          "title": "VariableWidthStrokeProperties",
+          "url": "https://developers.figma.com/docs/plugins/api/VariableWidthStrokeProperties/"
+        },
+        {
+          "path": "/docs/plugins/api/Vector",
+          "title": "Vector",
+          "url": "https://developers.figma.com/docs/plugins/api/Vector/"
+        },
+        {
+          "path": "/docs/plugins/api/VectorNetwork",
+          "title": "VectorNetwork",
+          "url": "https://developers.figma.com/docs/plugins/api/VectorNetwork/"
+        },
+        {
+          "path": "/docs/plugins/api/VectorNode",
+          "title": "VectorNode",
+          "url": "https://developers.figma.com/docs/plugins/api/VectorNode/"
+        },
+        {
+          "path": "/docs/plugins/api/VectorPath",
+          "title": "VectorPath",
+          "url": "https://developers.figma.com/docs/plugins/api/VectorPath/"
+        },
+        {
+          "path": "/docs/plugins/api/Video",
+          "title": "Video",
+          "url": "https://developers.figma.com/docs/plugins/api/Video/"
+        },
+        {
+          "path": "/docs/plugins/api/WashiTapeNode",
+          "title": "WashiTapeNode",
+          "url": "https://developers.figma.com/docs/plugins/api/WashiTapeNode/"
+        },
+        {
+          "path": "/docs/plugins/api/WidgetNode",
+          "title": "WidgetNode",
+          "url": "https://developers.figma.com/docs/plugins/api/WidgetNode/"
+        },
+        {
+          "path": "/docs/plugins/async-tasks",
+          "title": "Asynchronous Tasks",
+          "url": "https://developers.figma.com/docs/plugins/async-tasks/"
+        },
+        {
+          "path": "/docs/plugins/build-script",
+          "title": "Build Scripts",
+          "url": "https://developers.figma.com/docs/plugins/build-script/"
+        },
+        {
+          "path": "/docs/plugins/codegen-plugins",
+          "title": "Plugins for Code Generation",
+          "url": "https://developers.figma.com/docs/plugins/codegen-plugins/"
+        },
+        {
+          "path": "/docs/plugins/creating-ui",
+          "title": "Creating a User Interface",
+          "url": "https://developers.figma.com/docs/plugins/creating-ui/"
+        },
+        {
+          "path": "/docs/plugins/css-variables",
+          "title": "CSS Variables and Theming",
+          "url": "https://developers.figma.com/docs/plugins/css-variables/"
+        },
+        {
+          "path": "/docs/plugins/debugging",
+          "title": "Debugging",
+          "url": "https://developers.figma.com/docs/plugins/debugging/"
+        },
+        {
+          "path": "/docs/plugins/editing-properties",
+          "title": "Editing Properties",
+          "url": "https://developers.figma.com/docs/plugins/editing-properties/"
+        },
+        {
+          "path": "/docs/plugins/figma-components",
+          "title": "Figma Components",
+          "url": "https://developers.figma.com/docs/plugins/figma-components/"
+        },
+        {
+          "path": "/docs/plugins/frozen-plugins",
+          "title": "Frozen Plugins",
+          "url": "https://developers.figma.com/docs/plugins/frozen-plugins/"
+        },
+        {
+          "path": "/docs/plugins/get-help",
+          "title": "Get Help",
+          "url": "https://developers.figma.com/docs/plugins/get-help/"
+        },
+        {
+          "path": "/docs/plugins/how-plugins-run",
+          "title": "How Plugins Run",
+          "url": "https://developers.figma.com/docs/plugins/how-plugins-run/"
+        },
+        {
+          "path": "/docs/plugins/libraries-and-bundling",
+          "title": "Libraries and Bundling",
+          "url": "https://developers.figma.com/docs/plugins/libraries-and-bundling/"
+        },
+        {
+          "path": "/docs/plugins/making-network-requests",
+          "title": "Making Network Requests",
+          "url": "https://developers.figma.com/docs/plugins/making-network-requests/"
+        },
+        {
+          "path": "/docs/plugins/manifest",
+          "title": "Plugin Manifest",
+          "url": "https://developers.figma.com/docs/plugins/manifest/"
+        },
+        {
+          "path": "/docs/plugins/migrating-to-dynamic-loading",
+          "title": "Migrating Plugins to Dynamically Load Pages",
+          "url": "https://developers.figma.com/docs/plugins/migrating-to-dynamic-loading/"
+        },
+        {
+          "path": "/docs/plugins/oauth-with-plugins",
+          "title": "OAuth with Plugins",
+          "url": "https://developers.figma.com/docs/plugins/oauth-with-plugins/"
+        },
+        {
+          "path": "/docs/plugins/plugin-parameters",
+          "title": "Accepting Parameters as Input",
+          "url": "https://developers.figma.com/docs/plugins/plugin-parameters/"
+        },
+        {
+          "path": "/docs/plugins/plugin-quickstart-guide",
+          "title": "Plugin Quickstart Guide",
+          "url": "https://developers.figma.com/docs/plugins/plugin-quickstart-guide/"
+        },
+        {
+          "path": "/docs/plugins/prerequisites",
+          "title": "Prerequisites",
+          "url": "https://developers.figma.com/docs/plugins/prerequisites/"
+        },
+        {
+          "path": "/docs/plugins/proposed-api",
+          "title": "Proposed API",
+          "url": "https://developers.figma.com/docs/plugins/proposed-api/"
+        },
+        {
+          "path": "/docs/plugins/publishing",
+          "title": "Publishing",
+          "url": "https://developers.figma.com/docs/plugins/publishing/"
+        },
+        {
+          "path": "/docs/plugins/requiring-payment",
+          "title": "Requiring Payment",
+          "url": "https://developers.figma.com/docs/plugins/requiring-payment/"
+        },
+        {
+          "path": "/docs/plugins/resource-links",
+          "title": "Resource Links",
+          "url": "https://developers.figma.com/docs/plugins/resource-links/"
+        },
+        {
+          "path": "/docs/plugins/samples",
+          "title": "Samples",
+          "url": "https://developers.figma.com/docs/plugins/samples/"
+        },
+        {
+          "path": "/docs/plugins/setting-editor-type",
+          "title": "Setting Editor Type",
+          "url": "https://developers.figma.com/docs/plugins/setting-editor-type/"
+        },
+        {
+          "path": "/docs/plugins/stability-updates",
+          "title": "Stability and Updates",
+          "url": "https://developers.figma.com/docs/plugins/stability-updates/"
+        },
+        {
+          "path": "/docs/plugins/textreview-plugins",
+          "title": "Text Review Plugins",
+          "url": "https://developers.figma.com/docs/plugins/textreview-plugins/"
+        },
+        {
+          "path": "/docs/plugins/typescript",
+          "title": "TypeScript",
+          "url": "https://developers.figma.com/docs/plugins/typescript/"
+        },
+        {
+          "path": "/docs/plugins/working-in-buzz",
+          "title": "Working in Buzz",
+          "url": "https://developers.figma.com/docs/plugins/working-in-buzz/"
+        },
+        {
+          "path": "/docs/plugins/working-in-dev-mode",
+          "title": "Working in Dev Mode",
+          "url": "https://developers.figma.com/docs/plugins/working-in-dev-mode/"
+        },
+        {
+          "path": "/docs/plugins/working-in-figjam",
+          "title": "Working in FigJam",
+          "url": "https://developers.figma.com/docs/plugins/working-in-figjam/"
+        },
+        {
+          "path": "/docs/plugins/working-in-slides",
+          "title": "Working in Slides",
+          "url": "https://developers.figma.com/docs/plugins/working-in-slides/"
+        },
+        {
+          "path": "/docs/plugins/working-with-images",
+          "title": "Working with Images",
+          "url": "https://developers.figma.com/docs/plugins/working-with-images/"
+        },
+        {
+          "path": "/docs/plugins/working-with-rich-text",
+          "title": "Working with Rich Text",
+          "url": "https://developers.figma.com/docs/plugins/working-with-rich-text/"
+        },
+        {
+          "path": "/docs/plugins/working-with-text",
+          "title": "Working with Text",
+          "url": "https://developers.figma.com/docs/plugins/working-with-text/"
+        },
+        {
+          "path": "/docs/plugins/working-with-variables",
+          "title": "Working with Variables",
+          "url": "https://developers.figma.com/docs/plugins/working-with-variables/"
+        }
+      ]
+    },
+    "rest-api": {
+      "count": 51,
+      "pages": [
+        {
+          "path": "/docs/rest-api",
+          "title": "Introduction",
+          "url": "https://developers.figma.com/docs/rest-api/"
+        },
+        {
+          "path": "/docs/rest-api/activity-logs-action-types",
+          "title": "Action types",
+          "url": "https://developers.figma.com/docs/rest-api/activity-logs-action-types/"
+        },
+        {
+          "path": "/docs/rest-api/activity-logs-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/activity-logs-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/activity-logs-entity-types",
+          "title": "Entity types",
+          "url": "https://developers.figma.com/docs/rest-api/activity-logs-entity-types/"
+        },
+        {
+          "path": "/docs/rest-api/activity-logs-events",
+          "title": "Events",
+          "url": "https://developers.figma.com/docs/rest-api/activity-logs-events/"
+        },
+        {
+          "path": "/docs/rest-api/activity-logs",
+          "title": "Activity Logs",
+          "url": "https://developers.figma.com/docs/rest-api/activity-logs/"
+        },
+        {
+          "path": "/docs/rest-api/authentication",
+          "title": "Authentication",
+          "url": "https://developers.figma.com/docs/rest-api/authentication/"
+        },
+        {
+          "path": "/docs/rest-api/changelog",
+          "title": "Changelog",
+          "url": "https://developers.figma.com/docs/rest-api/changelog/"
+        },
+        {
+          "path": "/docs/rest-api/comments-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/comments-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/comments-property-types",
+          "title": "Property types",
+          "url": "https://developers.figma.com/docs/rest-api/comments-property-types/"
+        },
+        {
+          "path": "/docs/rest-api/comments-types",
+          "title": "Comments",
+          "url": "https://developers.figma.com/docs/rest-api/comments-types/"
+        },
+        {
+          "path": "/docs/rest-api/component-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/component-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/component-types",
+          "title": "Components and styles",
+          "url": "https://developers.figma.com/docs/rest-api/component-types/"
+        },
+        {
+          "path": "/docs/rest-api/dev-resources-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/dev-resources-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/dev-resources-types",
+          "title": "Types",
+          "url": "https://developers.figma.com/docs/rest-api/dev-resources-types/"
+        },
+        {
+          "path": "/docs/rest-api/dev-resources",
+          "title": "Dev Resources",
+          "url": "https://developers.figma.com/docs/rest-api/dev-resources/"
+        },
+        {
+          "path": "/docs/rest-api/discovery-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/discovery-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/discovery-schema",
+          "title": "JSON file schema",
+          "url": "https://developers.figma.com/docs/rest-api/discovery-schema/"
+        },
+        {
+          "path": "/docs/rest-api/discovery-text-types",
+          "title": "Text types",
+          "url": "https://developers.figma.com/docs/rest-api/discovery-text-types/"
+        },
+        {
+          "path": "/docs/rest-api/discovery",
+          "title": "Discovery",
+          "url": "https://developers.figma.com/docs/rest-api/discovery/"
+        },
+        {
+          "path": "/docs/rest-api/errors",
+          "title": "Errors",
+          "url": "https://developers.figma.com/docs/rest-api/errors/"
+        },
+        {
+          "path": "/docs/rest-api/file-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/file-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/file-node-types",
+          "title": "Node types",
+          "url": "https://developers.figma.com/docs/rest-api/file-node-types/"
+        },
+        {
+          "path": "/docs/rest-api/file-property-types",
+          "title": "Property types",
+          "url": "https://developers.figma.com/docs/rest-api/file-property-types/"
+        },
+        {
+          "path": "/docs/rest-api/files",
+          "title": "Figma files",
+          "url": "https://developers.figma.com/docs/rest-api/files/"
+        },
+        {
+          "path": "/docs/rest-api/library-analytics-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/library-analytics-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/library-analytics-intro",
+          "title": "Library Analytics",
+          "url": "https://developers.figma.com/docs/rest-api/library-analytics-intro/"
+        },
+        {
+          "path": "/docs/rest-api/payments-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/payments-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/payments-types",
+          "title": "Types",
+          "url": "https://developers.figma.com/docs/rest-api/payments-types/"
+        },
+        {
+          "path": "/docs/rest-api/payments",
+          "title": "Payments",
+          "url": "https://developers.figma.com/docs/rest-api/payments/"
+        },
+        {
+          "path": "/docs/rest-api/projects-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/projects-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/projects-types",
+          "title": "Projects",
+          "url": "https://developers.figma.com/docs/rest-api/projects-types/"
+        },
+        {
+          "path": "/docs/rest-api/rate-limits",
+          "title": "Rate Limits",
+          "url": "https://developers.figma.com/docs/rest-api/rate-limits/"
+        },
+        {
+          "path": "/docs/rest-api/republish-oauth-apps",
+          "title": "Re-publish OAuth Apps",
+          "url": "https://developers.figma.com/docs/rest-api/republish-oauth-apps/"
+        },
+        {
+          "path": "/docs/rest-api/scim-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/scim-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/scim-examples",
+          "title": "Examples",
+          "url": "https://developers.figma.com/docs/rest-api/scim-examples/"
+        },
+        {
+          "path": "/docs/rest-api/scim-supported-schemas",
+          "title": "Supported Schemas",
+          "url": "https://developers.figma.com/docs/rest-api/scim-supported-schemas/"
+        },
+        {
+          "path": "/docs/rest-api/scim",
+          "title": "SCIM API Reference",
+          "url": "https://developers.figma.com/docs/rest-api/scim/"
+        },
+        {
+          "path": "/docs/rest-api/scopes",
+          "title": "Scopes",
+          "url": "https://developers.figma.com/docs/rest-api/scopes/"
+        },
+        {
+          "path": "/docs/rest-api/users-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/users-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/users-types",
+          "title": "Users",
+          "url": "https://developers.figma.com/docs/rest-api/users-types/"
+        },
+        {
+          "path": "/docs/rest-api/variables-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/variables-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/variables-types",
+          "title": "Types",
+          "url": "https://developers.figma.com/docs/rest-api/variables-types/"
+        },
+        {
+          "path": "/docs/rest-api/variables",
+          "title": "Variables",
+          "url": "https://developers.figma.com/docs/rest-api/variables/"
+        },
+        {
+          "path": "/docs/rest-api/version-history-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/version-history-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/version-history-types",
+          "title": "Version history",
+          "url": "https://developers.figma.com/docs/rest-api/version-history-types/"
+        },
+        {
+          "path": "/docs/rest-api/webhooks-endpoints",
+          "title": "Endpoints",
+          "url": "https://developers.figma.com/docs/rest-api/webhooks-endpoints/"
+        },
+        {
+          "path": "/docs/rest-api/webhooks-events",
+          "title": "Events",
+          "url": "https://developers.figma.com/docs/rest-api/webhooks-events/"
+        },
+        {
+          "path": "/docs/rest-api/webhooks-security",
+          "title": "Security",
+          "url": "https://developers.figma.com/docs/rest-api/webhooks-security/"
+        },
+        {
+          "path": "/docs/rest-api/webhooks-types",
+          "title": "Types",
+          "url": "https://developers.figma.com/docs/rest-api/webhooks-types/"
+        },
+        {
+          "path": "/docs/rest-api/webhooks",
+          "title": "Webhooks V2",
+          "url": "https://developers.figma.com/docs/rest-api/webhooks/"
+        }
+      ]
+    },
+    "updates-to-figmas-developer-platform": {
+      "count": 1,
+      "pages": [
+        {
+          "path": "/docs/updates-to-figmas-developer-platform",
+          "title": "Updates to Figma’s developer platform",
+          "url": "https://developers.figma.com/docs/updates-to-figmas-developer-platform/"
+        }
+      ]
+    },
+    "widgets": {
+      "count": 78,
+      "pages": [
+        {
+          "path": "/docs/widgets",
+          "title": "Introduction",
+          "url": "https://developers.figma.com/docs/widgets/"
+        },
+        {
+          "path": "/docs/widgets/adding-hover-states",
+          "title": "Adding Hover States",
+          "url": "https://developers.figma.com/docs/widgets/adding-hover-states/"
+        },
+        {
+          "path": "/docs/widgets/api/api-reference",
+          "title": "API Reference",
+          "url": "https://developers.figma.com/docs/widgets/api/api-reference/"
+        },
+        {
+          "path": "/docs/widgets/api/component-AutoLayout",
+          "title": "<AutoLayout />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-AutoLayout/"
+        },
+        {
+          "path": "/docs/widgets/api/component-Ellipse",
+          "title": "<Ellipse />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-Ellipse/"
+        },
+        {
+          "path": "/docs/widgets/api/component-Fragment",
+          "title": "<Fragment />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-Fragment/"
+        },
+        {
+          "path": "/docs/widgets/api/component-Frame",
+          "title": "<Frame />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-Frame/"
+        },
+        {
+          "path": "/docs/widgets/api/component-Image",
+          "title": "<Image />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-Image/"
+        },
+        {
+          "path": "/docs/widgets/api/component-Input",
+          "title": "<Input />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-Input/"
+        },
+        {
+          "path": "/docs/widgets/api/component-Line",
+          "title": "<Line />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-Line/"
+        },
+        {
+          "path": "/docs/widgets/api/component-Rectangle",
+          "title": "<Rectangle />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-Rectangle/"
+        },
+        {
+          "path": "/docs/widgets/api/component-Span",
+          "title": "<Span />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-Span/"
+        },
+        {
+          "path": "/docs/widgets/api/component-SVG",
+          "title": "<SVG />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-SVG/"
+        },
+        {
+          "path": "/docs/widgets/api/component-Text",
+          "title": "<Text />",
+          "url": "https://developers.figma.com/docs/widgets/api/component-Text/"
+        },
+        {
+          "path": "/docs/widgets/api/figma-widget",
+          "title": "figma.widget",
+          "url": "https://developers.figma.com/docs/widgets/api/figma-widget/"
+        },
+        {
+          "path": "/docs/widgets/api/properties/widget-colormaptooptions",
+          "title": "colorMapToOptions",
+          "url": "https://developers.figma.com/docs/widgets/api/properties/widget-colormaptooptions/"
+        },
+        {
+          "path": "/docs/widgets/api/properties/widget-register",
+          "title": "register",
+          "url": "https://developers.figma.com/docs/widgets/api/properties/widget-register/"
+        },
+        {
+          "path": "/docs/widgets/api/properties/widget-useeffect",
+          "title": "useEffect",
+          "url": "https://developers.figma.com/docs/widgets/api/properties/widget-useeffect/"
+        },
+        {
+          "path": "/docs/widgets/api/properties/widget-usepropertymenu",
+          "title": "usePropertyMenu",
+          "url": "https://developers.figma.com/docs/widgets/api/properties/widget-usepropertymenu/"
+        },
+        {
+          "path": "/docs/widgets/api/properties/widget-usestickable",
+          "title": "useStickable",
+          "url": "https://developers.figma.com/docs/widgets/api/properties/widget-usestickable/"
+        },
+        {
+          "path": "/docs/widgets/api/properties/widget-usestickablehost",
+          "title": "useStickableHost",
+          "url": "https://developers.figma.com/docs/widgets/api/properties/widget-usestickablehost/"
+        },
+        {
+          "path": "/docs/widgets/api/properties/widget-usesyncedmap",
+          "title": "useSyncedMap",
+          "url": "https://developers.figma.com/docs/widgets/api/properties/widget-usesyncedmap/"
+        },
+        {
+          "path": "/docs/widgets/api/properties/widget-usesyncedstate",
+          "title": "useSyncedState",
+          "url": "https://developers.figma.com/docs/widgets/api/properties/widget-usesyncedstate/"
+        },
+        {
+          "path": "/docs/widgets/api/properties/widget-usewidgetid",
+          "title": "useWidgetId",
+          "url": "https://developers.figma.com/docs/widgets/api/properties/widget-usewidgetid/"
+        },
+        {
+          "path": "/docs/widgets/api/properties/widget-waitfortask",
+          "title": "waitForTask",
+          "url": "https://developers.figma.com/docs/widgets/api/properties/widget-waitfortask/"
+        },
+        {
+          "path": "/docs/widgets/api/type-AlignItems",
+          "title": "AlignItems",
+          "url": "https://developers.figma.com/docs/widgets/api/type-AlignItems/"
+        },
+        {
+          "path": "/docs/widgets/api/type-ArcData",
+          "title": "ArcData",
+          "url": "https://developers.figma.com/docs/widgets/api/type-ArcData/"
+        },
+        {
+          "path": "/docs/widgets/api/type-BlendMode",
+          "title": "BlendMode",
+          "url": "https://developers.figma.com/docs/widgets/api/type-BlendMode/"
+        },
+        {
+          "path": "/docs/widgets/api/type-Color",
+          "title": "Color",
+          "url": "https://developers.figma.com/docs/widgets/api/type-Color/"
+        },
+        {
+          "path": "/docs/widgets/api/type-Constraint",
+          "title": "Constraint",
+          "url": "https://developers.figma.com/docs/widgets/api/type-Constraint/"
+        },
+        {
+          "path": "/docs/widgets/api/type-CornerRadius",
+          "title": "CornerRadius",
+          "url": "https://developers.figma.com/docs/widgets/api/type-CornerRadius/"
+        },
+        {
+          "path": "/docs/widgets/api/type-Effect",
+          "title": "Effect",
+          "url": "https://developers.figma.com/docs/widgets/api/type-Effect/"
+        },
+        {
+          "path": "/docs/widgets/api/type-FontWeight",
+          "title": "FontWeight",
+          "url": "https://developers.figma.com/docs/widgets/api/type-FontWeight/"
+        },
+        {
+          "path": "/docs/widgets/api/type-GradientPaint",
+          "title": "GradientPaint",
+          "url": "https://developers.figma.com/docs/widgets/api/type-GradientPaint/"
+        },
+        {
+          "path": "/docs/widgets/api/type-HoverStyle",
+          "title": "HoverStyle",
+          "url": "https://developers.figma.com/docs/widgets/api/type-HoverStyle/"
+        },
+        {
+          "path": "/docs/widgets/api/type-ImagePaint",
+          "title": "ImagePaint",
+          "url": "https://developers.figma.com/docs/widgets/api/type-ImagePaint/"
+        },
+        {
+          "path": "/docs/widgets/api/type-LayoutGap",
+          "title": "LayoutGap",
+          "url": "https://developers.figma.com/docs/widgets/api/type-LayoutGap/"
+        },
+        {
+          "path": "/docs/widgets/api/type-Padding",
+          "title": "Padding",
+          "url": "https://developers.figma.com/docs/widgets/api/type-Padding/"
+        },
+        {
+          "path": "/docs/widgets/api/type-Paint",
+          "title": "Paint",
+          "url": "https://developers.figma.com/docs/widgets/api/type-Paint/"
+        },
+        {
+          "path": "/docs/widgets/api/type-PlaceholderProps",
+          "title": "PlaceholderProps",
+          "url": "https://developers.figma.com/docs/widgets/api/type-PlaceholderProps/"
+        },
+        {
+          "path": "/docs/widgets/api/type-PropertyMenu",
+          "title": "PropertyMenu",
+          "url": "https://developers.figma.com/docs/widgets/api/type-PropertyMenu/"
+        },
+        {
+          "path": "/docs/widgets/api/type-Size",
+          "title": "Size",
+          "url": "https://developers.figma.com/docs/widgets/api/type-Size/"
+        },
+        {
+          "path": "/docs/widgets/api/type-SolidPaint",
+          "title": "SolidPaint",
+          "url": "https://developers.figma.com/docs/widgets/api/type-SolidPaint/"
+        },
+        {
+          "path": "/docs/widgets/api/type-StrokeAlign",
+          "title": "StrokeAlign",
+          "url": "https://developers.figma.com/docs/widgets/api/type-StrokeAlign/"
+        },
+        {
+          "path": "/docs/widgets/api/type-StrokeCap",
+          "title": "StrokeCap",
+          "url": "https://developers.figma.com/docs/widgets/api/type-StrokeCap/"
+        },
+        {
+          "path": "/docs/widgets/api/type-SyncedMap",
+          "title": "SyncedMap",
+          "url": "https://developers.figma.com/docs/widgets/api/type-SyncedMap/"
+        },
+        {
+          "path": "/docs/widgets/api/type-TextEditEvent",
+          "title": "TextEditEvent",
+          "url": "https://developers.figma.com/docs/widgets/api/type-TextEditEvent/"
+        },
+        {
+          "path": "/docs/widgets/api/type-Transform",
+          "title": "Transform",
+          "url": "https://developers.figma.com/docs/widgets/api/type-Transform/"
+        },
+        {
+          "path": "/docs/widgets/api/type-WidgetAttachedStickablesChangedEvent",
+          "title": "WidgetAttachedStickablesChangedEvent",
+          "url": "https://developers.figma.com/docs/widgets/api/type-WidgetAttachedStickablesChangedEvent/"
+        },
+        {
+          "path": "/docs/widgets/api/type-WidgetClickEvent",
+          "title": "WidgetClickEvent",
+          "url": "https://developers.figma.com/docs/widgets/api/type-WidgetClickEvent/"
+        },
+        {
+          "path": "/docs/widgets/api/type-WidgetStuckEvent",
+          "title": "WidgetStuckEvent",
+          "url": "https://developers.figma.com/docs/widgets/api/type-WidgetStuckEvent/"
+        },
+        {
+          "path": "/docs/widgets/api/typings",
+          "title": "The Typings File",
+          "url": "https://developers.figma.com/docs/widgets/api/typings/"
+        },
+        {
+          "path": "/docs/widgets/best-practices",
+          "title": "Best Practices",
+          "url": "https://developers.figma.com/docs/widgets/best-practices/"
+        },
+        {
+          "path": "/docs/widgets/figma-figjam-widgets",
+          "title": "Figma and FigJam Widgets",
+          "url": "https://developers.figma.com/docs/widgets/figma-figjam-widgets/"
+        },
+        {
+          "path": "/docs/widgets/get-help",
+          "title": "Get Help",
+          "url": "https://developers.figma.com/docs/widgets/get-help/"
+        },
+        {
+          "path": "/docs/widgets/handling-user-events",
+          "title": "Handling User Events",
+          "url": "https://developers.figma.com/docs/widgets/handling-user-events/"
+        },
+        {
+          "path": "/docs/widgets/how-widgets-run",
+          "title": "How Widgets Run",
+          "url": "https://developers.figma.com/docs/widgets/how-widgets-run/"
+        },
+        {
+          "path": "/docs/widgets/images-in-widgets",
+          "title": "Images in Widgets",
+          "url": "https://developers.figma.com/docs/widgets/images-in-widgets/"
+        },
+        {
+          "path": "/docs/widgets/making-network-requests",
+          "title": "Making Network Requests",
+          "url": "https://developers.figma.com/docs/widgets/making-network-requests/"
+        },
+        {
+          "path": "/docs/widgets/managing-multiple-widgets",
+          "title": "Managing Multiple Widgets",
+          "url": "https://developers.figma.com/docs/widgets/managing-multiple-widgets/"
+        },
+        {
+          "path": "/docs/widgets/prerequisites",
+          "title": "Prerequisites",
+          "url": "https://developers.figma.com/docs/widgets/prerequisites/"
+        },
+        {
+          "path": "/docs/widgets/prototyping-widget-ui",
+          "title": "Prototyping Widget UI",
+          "url": "https://developers.figma.com/docs/widgets/prototyping-widget-ui/"
+        },
+        {
+          "path": "/docs/widgets/samples",
+          "title": "Samples",
+          "url": "https://developers.figma.com/docs/widgets/samples/"
+        },
+        {
+          "path": "/docs/widgets/setting-editor-type",
+          "title": "Setting Editor Type",
+          "url": "https://developers.figma.com/docs/widgets/setting-editor-type/"
+        },
+        {
+          "path": "/docs/widgets/setup-guide",
+          "title": "Setup Guide",
+          "url": "https://developers.figma.com/docs/widgets/setup-guide/"
+        },
+        {
+          "path": "/docs/widgets/stability-and-updates",
+          "title": "Stability and Updates",
+          "url": "https://developers.figma.com/docs/widgets/stability-and-updates/"
+        },
+        {
+          "path": "/docs/widgets/testing",
+          "title": "Testing",
+          "url": "https://developers.figma.com/docs/widgets/testing/"
+        },
+        {
+          "path": "/docs/widgets/text-editing",
+          "title": "Text Editing",
+          "url": "https://developers.figma.com/docs/widgets/text-editing/"
+        },
+        {
+          "path": "/docs/widgets/undo-redo",
+          "title": "Undo/Redo for Widgets",
+          "url": "https://developers.figma.com/docs/widgets/undo-redo/"
+        },
+        {
+          "path": "/docs/widgets/using-the-plugin-api",
+          "title": "Using the Plugin API",
+          "url": "https://developers.figma.com/docs/widgets/using-the-plugin-api/"
+        },
+        {
+          "path": "/docs/widgets/whats-supported",
+          "title": "What's Supported",
+          "url": "https://developers.figma.com/docs/widgets/whats-supported/"
+        },
+        {
+          "path": "/docs/widgets/widget-manifest",
+          "title": "Widget Manifest",
+          "url": "https://developers.figma.com/docs/widgets/widget-manifest/"
+        },
+        {
+          "path": "/docs/widgets/widget-state-and-multiplayer",
+          "title": "Widget State & Multiplayer",
+          "url": "https://developers.figma.com/docs/widgets/widget-state-and-multiplayer/"
+        },
+        {
+          "path": "/docs/widgets/widget-state",
+          "title": "Widget State",
+          "url": "https://developers.figma.com/docs/widgets/widget-state/"
+        },
+        {
+          "path": "/docs/widgets/widgets-vs-plugins",
+          "title": "Widgets vs Plugins",
+          "url": "https://developers.figma.com/docs/widgets/widgets-vs-plugins/"
+        },
+        {
+          "path": "/docs/widgets/working-with-lists",
+          "title": "Working with Lists",
+          "url": "https://developers.figma.com/docs/widgets/working-with-lists/"
+        },
+        {
+          "path": "/docs/widgets/working-with-variables",
+          "title": "Working with Variables",
+          "url": "https://developers.figma.com/docs/widgets/working-with-variables/"
+        },
+        {
+          "path": "/docs/widgets/working-with-widgets",
+          "title": "Working with Widgets",
+          "url": "https://developers.figma.com/docs/widgets/working-with-widgets/"
+        }
+      ]
+    }
+  }
+}
